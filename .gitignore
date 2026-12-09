@@ -1,0 +1,17 @@
+# Raw CMS data (public, download separately; see data/README.md)
+data/raw/
+*.csv
+*.zip
+
+# Python virtual environment
+venv/
+.venv/
+
+# Jupyter and Python caches
+.ipynb_checkpoints/
+__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
